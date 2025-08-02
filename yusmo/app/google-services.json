@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "717234560414",
+    "project_id": "yusmo-d4176",
+    "storage_bucket": "yusmo-d4176.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:717234560414:android:482cb421cefb58704aca8f",
+        "android_client_info": {
+          "package_name": "com.example.gallery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAU5F2YRFxsp6DWfR3nFSPYOmc_QrRftrc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
